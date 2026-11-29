@@ -6,12 +6,13 @@
       "status": "Active",
       "started": "Late June 2026",
       "field": "Atomic Physics • Electron Scattering • Physical Chemistry",
-      "summary": "An independent investigation into the reported electron gain enthalpies of argon and krypton through scattering theory and historical scientific literature.",
+      "summary": "A historical reconstruction of the published argon and krypton electron-affinity estimates, with complementary work on low-energy scattering theory; Classroom manuscript submitted to Resonance.",
       "pages": [
         "current-status",
         "literature",
         "mathematical-notes",
-        "overview"
+        "overview",
+        "source-audit"
       ],
       "researchNotes": [
         {
@@ -20,6 +21,13 @@
           "date": "August 2026",
           "version": "Version 1.0",
           "summary": "An elementary derivation of the zero-energy Jost–Volterra integral equation for the attractive r⁻⁴ polarization potential."
+        },
+        {
+          "slug": "rn-002",
+          "title": "RN-002 — Why argon and krypton share a tabulated electron-affinity estimate",
+          "date": "23 November 2026",
+          "version": "Revised draft v0.7",
+          "summary": "A historical three-point quadratic reconstruction of the noble-gas electron-affinity estimates, including five-element checks and limitations."
         }
       ],
       "logEntries": [
@@ -113,6 +121,41 @@
           "date": "August 2026",
           "phase": "Phase IV — Historical Investigation",
           "summary": "Defining the central unresolved question after examining the foundational electron-affinity literature."
+        },
+        {
+          "slug": "013-historical-estimates-and-rounding",
+          "title": "Finding the Published Estimates and Testing the Rounding Explanation",
+          "date": "17–18 November 2026",
+          "phase": "Historical reconstruction",
+          "summary": "Tracing a teaching-table reference to Bratsch and Lagowski (1986) and reconstructing the argon and krypton estimates."
+        },
+        {
+          "slug": "014-preparing-rn-002",
+          "title": "Developing RN-002 and Separating Numerical Agreement from Provenance",
+          "date": "20 November 2026",
+          "phase": "Historical reconstruction",
+          "summary": "Drafting the historical calculation and distinguishing a reproducible numerical match from proof of NCERT's source."
+        },
+        {
+          "slug": "015-scattering-model-crosschecks",
+          "title": "Testing the Separate Scattering-Model Connection",
+          "date": "21–23 November 2026",
+          "phase": "Scattering-model cross-checks",
+          "summary": "Benchmarking published scattering models, investigating stable poles, and explicitly separating pole energies from electron affinities."
+        },
+        {
+          "slug": "016-fixing-the-spectroscopic-reconstruction",
+          "title": "Finalizing the Five-Element Historical Reconstruction",
+          "date": "23 November 2026",
+          "phase": "Historical reconstruction and reproducibility",
+          "summary": "Correcting krypton's excited-state input, verifying rounded tables and testing model sensitivity."
+        },
+        {
+          "slug": "017-resonance-classroom-submission",
+          "title": "Resonance Classroom Manuscript Submitted",
+          "date": "24–29 November 2026",
+          "phase": "Manuscript preparation and submission",
+          "summary": "Preparing the Classroom article and reproducibility materials, then submitting on 29 November; editorial outcome pending."
         }
       ]
     }

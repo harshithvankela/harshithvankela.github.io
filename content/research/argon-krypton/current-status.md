@@ -1,115 +1,74 @@
 ---
 title: Current Status
-lastUpdated: August 2026
+lastUpdated: 29 November 2026
 status: Active
-phase: Phase IV — Historical Investigation
-summary: A snapshot of the current state of the investigation.
+phase: Historical reconstruction complete; Classroom manuscript submitted
+summary: The reconstruction explains the printed equality; provenance and scattering interpretation remain open. Submission to Resonance is pending editorial decision.
 ---
 
 # Current Status
 
-This page provides a snapshot of the investigation as it stands today.
+**Updated 29 November 2026**
 
-Unlike the Research Journal, which records the project chronologically, this document reflects the current understanding of the problem, the evidence collected so far, and the questions that remain unanswered.
+**Historical reconstruction:** Complete as a reproducible reconstruction of the published estimates.  
+**Classroom manuscript:** Submitted to *Resonance* on **29 November 2026**; **editorial outcome pending**.  
+**Broader research investigation:** Active, with clearly identified unanswered questions.
 
----
+## What has been established
 
-# Current Phase
+### Where the equal estimates occur
 
-**Phase IV — Historical Investigation**
+Bratsch and Lagowski (1986) print **−1.0 eV** as estimated electron affinities for **both Ar and Kr**. A University of Wisconsin chemistry appendix cites this work and lists the corresponding electron-addition enthalpy at **+96.49 kJ/mol**. NCERT gives **+96 kJ/mol** for both atoms. The numerical match establishes a possible route to the teaching-table entries, **not a proven NCERT citation chain**.
 
-The theoretical investigation into low-energy electron scattering has established a working mathematical framework.
+### Reconstruction from the cited inputs
 
-The current focus is tracing the historical origin of the commonly reported electron gain enthalpy values for argon and krypton through the primary scientific literature.
+A **three-point quadratic extrapolation** using the historical spectroscopic thresholds gives:
 
----
+| Quantity | Argon | Krypton |
+|---|---:|---:|
+| Reconstructed estimate | −0.9961 eV | −0.9647 eV |
+| Estimate printed in 1986 | −1.0 eV | −1.0 eV |
+| Conversion of the **printed** estimate | +96.49 kJ/mol | +96.49 kJ/mol |
+| NCERT whole-number entry | +96 kJ/mol | +96 kJ/mol |
 
-# Primary Research Question
+The same input-selection rule reproduces the five rounded estimates printed for **He, Ne, Ar, Kr and Xe**. A separate 298.15 K check also reproduces the five printed formation-enthalpy entries from the **printed** affinities.
 
-> **Where did the commonly quoted electron gain enthalpy of approximately +96 kJ/mol first originate?**
+Krypton's third interpolation point requires the **excited 5s state of Y²⁺**. Subtracting the historical excitation energy from the threshold changes it from **20.52 eV to 19.59433 eV**. Omitting the correction does not follow the same outer-electron configuration.
 
-Although this value appears in many educational resources, none of the primary references examined so far support it directly.
+### Limits of the result
 
-Understanding how this value entered the scientific and educational literature is now the principal objective of the project.
+- These are **historical estimates reconstructed from a chosen extrapolation**, not direct experimental electron affinities.
+- The authors' exact original intermediate arithmetic is not available; the printed values were already known during this retrospective reconstruction.
+- A four-point fit **reverses the Ar/Kr ordering**. The small difference in the displayed unrounded outputs must not be treated as a robust measured difference.
+- The 1986 paper gives an approximate **0.2 eV** uncertainty for most estimated affinities, without a covariance or uncertainty for the **Ar–Kr difference**.
+- **Which compilation NCERT consulted remains unknown.**
 
----
+## Scattering-theory work
 
-# Verified Findings
+[RN-001](/research/argon-krypton/research-notes/rn-001) documents and checks an established zero-energy Jost–Volterra formulation for the $r^{-4}$ polarization potential.
 
-## Electron Affinity Literature
+During 21–23 November I tested a separate scattering model against selected published benchmarks. Correcting conflicting parameter assignments made the krypton real-energy test agree with the selected benchmark; an additional argon comparison matched a selected angular segment. The model pole-energy magnitudes were approximately **348 meV for Ar** and **176 meV for Kr**. These belong to the scattering models. They **do not establish either atom's electron affinity**. The parameter-uncertainty assessment remained conditional without the covariance matrix.
 
-🟢 **Pritchard (1953)** does not assign a positive electron affinity to argon and does not discuss krypton.
+The historical reconstruction became the focus of the Classroom manuscript because its claim can be checked directly against the cited tables.
 
-🟢 **Berry (1969)** does not assign positive electron affinities to argon or krypton.
+## Submission and reproducibility
 
-🟢 **Hotop & Lineberger (1975)** recommend:
+Between 24 and 29 November 2026, I prepared a three-page Classroom manuscript and a supporting reproducibility package. A fresh execution reproduced the archived results file byte for byte and matched **twenty tabulated comparison entries** across five elements. These checks share inputs and are not twenty independent measurements.
 
-> EA(Ar) < 0
+The journal office directed portal submission, and the Classroom manuscript **“Why argon and krypton share a tabulated electron affinity”** was submitted to *Resonance* on **29 November 2026**. **It has not been reported as accepted or published.**
 
-> EA(Kr) < 0
+The work used ChatGPT for source-finding assistance, historical interpretation, reconstruction, Python scripting, and writing/formatting support; the research log discloses this role.
 
-🟢 **Hotop & Lineberger (1985)** maintain the same recommendation while discussing metastable excited negative-ion states.
+## Available materials
 
----
+- [RN-002 research note](/research/argon-krypton/research-notes/rn-002) and [three-page technical PDF](/research/argon-krypton/RN-002-technical-note-v0.7.pdf)
+- [Reproducibility archive (ZIP)](/research/argon-krypton/RN-002-reconstruction.zip)
+- [Claim-by-claim source audit](/research/argon-krypton/source-audit)
+- [Input tables](/research/argon-krypton/tables-and-method/02-Input-tables.pdf), [result tables](/research/argon-krypton/tables-and-method/03-Result-tables.pdf), [Python listing](/research/argon-krypton/tables-and-method/04-Python-listing.pdf), [source-audit PDF](/research/argon-krypton/tables-and-method/05-Source-audit.pdf)
 
-## Scattering Theory
+## Open research questions
 
-🟢 The theoretical framework for low-energy polarization scattering has been reconstructed independently.
+1. Which compilation did NCERT use, and who first published **the equal Ar–Kr pair**?
+2. Can any scattering state that has been independently validated be assigned physical meaning consistent with the historical isoelectronic configurations?
 
-🟢 The exact zero-energy solution has been derived and verified.
-
-🟢 Primary scattering-theory papers by O'Malley (1961–1963), Gao, Idziaszek, and Fedus have been examined.
-
-🟢 Direct comparison with the original literature confirmed that the independently developed derivation follows a different mathematical route from O'Malley's modified Mathieu-function approach. :contentReference[oaicite:0]{index=0}
-
----
-
-# Working Hypotheses
-
-🟡 The commonly reported +96 kJ/mol value originated through later educational convention rather than from the foundational experimental literature.
-
-🟡 The historical citation trail can be reconstructed through textbooks, handbooks, and review articles.
-
-🟡 The independently reconstructed scattering derivation may provide a useful alternative perspective, even where it reproduces established results.
-
----
-
-# Open Questions
-
-- When did the +96 kJ/mol value first appear in the literature?
-- Which publication introduced it?
-- Was it experimentally measured, theoretically estimated, or adopted through convention?
-- How did it become widely accepted in chemistry education?
-- Can the scattering-theory derivation be extended beyond reproducing known results?
-
----
-
-# Active Research Threads
-
-| Thread | Status |
-|---------|--------|
-| Historical origin of +96 kJ/mol | 🟢 Active |
-| Primary literature review | 🟢 Active |
-| Scattering-theory derivation | 🟡 Parked |
-| Independent mathematical reconstruction | 🟡 Under revision |
-| Publication preparation | 🔴 Not started |
-
----
-
-# Next Planned Steps
-
-1. Continue tracing the citation history of the reported electron gain enthalpy values through educational and reference literature.
-
-2. Read additional primary references, including Zollweg (1969).
-
-3. Resume the scattering-theory investigation by reformulating the perturbation expansion around the exact zero-energy solution.
-
-4. Continue documenting each milestone in the Research Journal.
-
----
-
-# Status Summary
-
-The project has evolved from an attempt to explain a chemistry textbook value into a broader investigation combining theoretical scattering physics with historical analysis of the scientific literature.
-
-The original question remains open, but the investigation has already eliminated several commonly assumed sources and established a clear direction for future work.
+The evidence supports an explanation of the **numerical equality at printed precision**. It does not establish the editorial provenance or solve the separate physical-state problem.
